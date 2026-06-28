@@ -14,6 +14,12 @@ This project includes:
 - Sound effects (jump, milestone, death)
 - Clean collision system
 
+
+---
+
+## Video:
+[![VIDEO](https://i.ytimg.com/vi/kqicJz02JSA/oardefault.jpg?sqp=-oaymwEoCM0CENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDW9v3ypK0lbw7WIkUc_KNXKmoYoA&usqp=CCk)](https://www.youtube.com/shorts/kqicJz02JSA)
+
 ---
 
 # 📦 Hardware Requirements
